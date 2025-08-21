@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Data, Cloud and AI Confex & Awards 2024 - Gain Skills">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Data, Cloud and AI Confex & Awards 2024 - Gain Skills">
+    <meta property="og:description" content="">
+    <meta property="og:image" content="">
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:domain" content="www.gainskillsmedia.com">
+    <meta property="twitter:url" content="">
+    <meta name="twitter:title" content="Data, Cloud and AI Confex & Awards 2024 - Gain Skills">
+    <meta name="twitter:description" content="">
+    <meta name="twitter:image" content="">
+
+    <script src="https://gainskillsmedia.in/js/tailwind.main.min.js"></script>
+    <script src="./js/tailwind.config.js?v=1.1002"></script>
+    <link rel="stylesheet" href="./css/animate/animate.min.css">
+    <link rel="stylesheet" href="./css/loader.css">
+    <link rel="stylesheet" href="./css/style.css?v=1.10001">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/awards.css">
+    <link rel="stylesheet" href="./css/speakers.css">
+    <link rel="stylesheet" href="./css/partners.css">
+    <link rel="stylesheet" href="./css/venue.css">
+    <link rel="stylesheet" href="./css/pricing.css">
+    <!--<script src="./js/count.js"></script>-->
+    <link rel="icon" type="image/x-icon" href="./assets/logos/favicon.png">
+    <title>Data, Cloud and AI - Home Page</title>
+    <script type="text/javascript">
+        (function (c, l, a, r, i, t, y) {
+            c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+            t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+            y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+        })(window, document, "clarity", "script", "fmqlp4jtcy");
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C2ZLV7LVZ0"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-C2ZLV7LVZ0');
+    </script>
+</head>
+
+<body>
+
+    <!-- <section class="fixed z-50 bottom-5 right-5">
+        <a class="whatsapp-desktop-icon whatsapp-icon hidden md:block" aria-label="Chat on WhatsApp"  target="_blank" href="https://web.whatsapp.com/send?phone=+919076000454&amp;text=Hi%20Gain%20Skills%20Team,%20I%20have%20some%20queries%20regarding%20your%20Data,%20Cloud%20and%20AI%20event.">
+            <img src="https://gainskillsmedia.com/assets/icons/wa-icon.png" alt="" class="w-12 rounded" />
+        </a>
+        <a class="whatsapp-desktop-icon whatsapp-icon md:hidden block" aria-label="Chat on WhatsApp"  target="_blank" href="https://wa.me/+919076000454?text=Hi%20Gain%20Skills%20Team,%20I%20have%20some%20queries%20regarding%20your%20Data,%20Cloud%20and%20AI%20event.">
+            <img src="https://gainskillsmedia.com/assets/icons/wa-icon.png" alt="" class="w-12 rounded" />
+        </a>
+    </section> -->
+
+    <div class="loader-container">
+        <div class="loader-img-container">
+            <img src="./assets/icons/gs.webp" alt="gs-loader" class="loader-img" loading="lazy" />
+        </div>
+    </div>
+
+    <nav class="navbar-container w-full shadow-lg fixed bg-black top-0 left-0 z-50 px-3" id="navbar">
+        <div class="container mx-auto py-6 xlg:px-16 sm:px-8">
+            <div class="navbar-content-container w-full lg:flex lg:flex-row lg:items-center lg:justify-between grid grid-cols-2 gap-5">
+                <a href="./" class="flex h-full items-center justify-start">
+                    <img src="./assets/logos/logo-sm.webp" alt="logo" class="nav-logo sm:w-52 w-[100%]" loading="lazy" />
+                </a>
+                <div class="nav-menu-container lg:hidden flex flex-col items-end justify-end w-full">
+                    <img src="./assets/icons/menu-light.webp" alt="menu" class="nav-menu w-8 p-1 rounded" onclick="navToggle()" loading="lazy" />
+                </div>
+                <div class="lg:flex lg:flex-row items-center lg:justify-between hidden xlg:w-2/3 flex-row-reverse gap-5 col-span-2" id="navbar-link">
+                    <div class="nav-link-container max-lg:w-full uppercase lg:flex lg:flex-row flex-col flex lg:items-center items-start lg:mt-0 justify-between gap-5 col-span-2 transition-all ease-linear duration-300">
+                        <a href="./" class="nav-link-text hover:text-themeYellow font-[300]">Home</a>
+                        <a href="./pages/partners.html" class="nav-link-text hover:text-themeYellow font-[300]">Partners</a>
+                        <a href="#speakers" class="nav-link-text hover:text-themeYellow font-[300]">Speakers</a>
+                        <!-- <span class="nav-sub-list relative" onclick="navToggleChapter()">
+                            <span class="nav-link-text font-semibold">Chapters</span>
+                            <div class="nav-sub-ul lg:w-40 w-52 hidden lg:absolute relative lg:-left-1 max-lg:ps-3 pt-3" id="nav-sub-li"> 
+                                <ul class="lg:shadow bg-white">
+                                    <li class="nav-sub-li"><a target="_blank" href="https://dcx.gainskillsmedia.com/past/1st/" class="font-semibold nav-link-text w-100 text-start px-4 py-2 hover:text-themeYellow block">1st #Mumbai</a></li>
+                                    <li class="nav-sub-li"><a href="./" class="font-semibold nav-link-text w-100 text-start px-4 py-2 max-lg-pb-0 hover:text-themeYellow block">8th #Dubai</a></li>
+                                </ul>
+                            </div>
+                        </span> -->
+                        <a href="#awards" class="nav-link-text hover:text-themeYellow font-[300]">Awards</a>
+                        <a href="./pages/pricing.html" class="nav-link-text hover:text-themeYellow font-[300]">Pricing</a>
+                        <a href="./pages/venue.html" class="nav-link-text hover:text-themeYellow font-[300]">Venue</a>
+                        <a href="./pages/register.html" class="nav-link-text hover:text-themeYellow font-[300] block lg:hidden">Register</a>
+                    </div>
+                    <div class="hidden lg:block">
+                        <a href="./pages/register.html" class="nav-link-text uppercase bg-themeYellow px-5 py-1 text-black font-bold nav-link-btn flex flex-row gap-2 items-center justify-center hover:bg-neon">Register Now
+                            <!--<svg width="12" height="16" viewBox="0 0 12 16" fill="none" xmlns="http://www.w3.org/2000/svg">-->
+                            <!--    <g id="Arrow Container">-->
+                            <!--        <path id="Arrow" d="M10 4H3M10 4V11M10 4L2 12" stroke="black"/>-->
+                            <!--    </g>-->
+                            <!--</svg>-->
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero-container text-white bg-black">
+        <div class="container mx-auto xlg:px-16 sm:px-8 px-4">
+            <div class="xl:pt-52 pt-48">
+                <div class="w-full">
+                    <img src="./assets/logos/logo-xl.webp" alt="event-logo" class="w-full" loading="lazy" />
+                    <div class="w-full flex xl:flex-row flex-col items-center xl:justify-between justify-center mt-6 gap-4">
+                        <p class="lg:text-[64px] md:text-[52px] text-[40px] text-center font-thin tracking-widest xl:min-w-[812px]">CONFEX & AWARDS 2024</p>
+                        <div class="h-full w-full hidden xl:block">
+                            <hr class="w-full bg-white text-white">
+                        </div>
+                        <img src="./assets/logos/gainskillswhite.webp" alt="gs-logo" class="lg:w-72 md:w-64 w-48" loading="lazy" />
+                    </div>
+                </div>
+                <div class="tag-line w-full mt-16">
+                    <p class="md:text-[28px] text-[24px] text-center text-neon tracking-wider">Fusing Intelligence & Agility: Unleashing AI, Cloud, and Data Synergies for Business Excellence</p>
+                </div>
+                <div class="btn-container w-full flex flex-col items-center justify-center pb-8 pt-16">
+                    <a href="./pages/register.html" class="md:text-[52px] text-[28px] max-md:w-full hover:bg-neon bg-themeYellow text-black md:px-32 font-bold rounded-full md:py-2 py-4 flex flex-row items-center justify-center gap-5">
+                        <span class="mb-0 w-fit">Register Now</span>
+                        <!--<svg width="36" height="48" viewBox="0 0 12 16" fill="none" xmlns="http://www.w3.org/2000/svg">-->
+                        <!--    <g id="Arrow Container">-->
+                        <!--        <path id="Arrow" d="M10 4H3M10 4V11M10 4L2 12" stroke="black"/>-->
+                        <!--    </g>-->
+                        <!--</svg>-->
+                    </a>
+                    <div class="flex md:flex-row flex-wrap flex-col items-center gap-3 mt-2 w-full md:max-w-[565px] mx-auto">
+                        <p class="bg-white text-black text-center font-medium px-8 py-1 uppercase w-full rounded-full md:text-[22px] text-[18px]">SEPTEMBER 12, 2024</p>
+                        <a href="https://maps.app.goo.gl/CGJ1H7ZN24i3SoKs9" target="_blank" class="bg-white text-black text-center font-medium px-8 py-1 uppercase w-full rounded-full md:text-[22px] text-[18px]">Holiday Inn Mumbai International Airport</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="about-us-container w-full pb-16 pt-16 relative z-2 bg-black">
+        <div style="display: none;" id="aboutTextContainer" class="about-text max-xl:overflow-y-scroll bg-black text-[20px] text-white w-[90%] xl:h-fit h-[fit] max-h-[80%] px-8 py-2 border-berry border-4 fixed z-[10] top-[15%] left-[5%]">
+            <div onclick="readAboutTextClose()" class="cursor-pointer border-berry border-[2px] px-2 py-1 font-black closePopUp bg-black absolute top-[10px] right-[20px]">✕</div>
+            <p class="mb-2">In today's rapidly evolving digital landscape, organizations worldwide are increasingly turning to the transformative potential of data, cloud, and AI to drive innovation and competitive advantage. Data, as the cornerstone of decision-making, is unlocking new business models and accelerating time-to-market, offering unparalleled opportunities for organizations to differentiate themselves in the market.</p>
+            <p class="mb-2">Cloud computing plays a pivotal role in this evolution, providing scalable and flexible infrastructure to manage and analyse vast datasets. By harnessing the power of the cloud, organizations can efficiently store, process, and analyse data, enabling them to derive valuable insights and make informed decisions with greater agility. Furthermore, the integration of AI with massive datasets is revolutionizing analytics capabilities, enabling organizations to move beyond descriptive and predictive analytics to cognitive analytics. This advancement not only enhances decision-making but also opens up new avenues for innovation and revenue generation.</p>
+            <p class="mb-2">However, as organizations embrace these technologies, ensuring data security and privacy is paramount. Robust security measures must be implemented to protect sensitive data and maintain customer trust.</p>
+            <p class="mb-2">In essence, the convergence of Data, Cloud, and AI is reshaping the way organizations operate and compete in the digital economy. Those that can effectively harness these technologies will not only gain actionable intelligence but also transform their operations to thrive in a rapidly changing business landscape.</p>
+            <p class="">The <span class="text-berry">Data</span>, <span class="text-berry">Cloud</span> & <span class="text-berry">AI</span> Confex & Awards 2024 offers a unique platform for innovation leaders to glean insights from seasoned experts. This event serves as a gathering ground for industry pioneers, providing invaluable opportunities to learn from senior professionals at the forefront of data, cloud, and AI technologies. Attendees can expect to gain deep insights, engage in meaningful discussions, and explore innovative strategies that are shaping the future of business in the digital age.</p>
+        </div>
+        <div class="container mx-auto xlg:px-16 sm:px-8 px-4 relative z-3">
+            <div class="grid grid-cols-12 w-full">
+                <div class="xl:col-start-1 xl:col-end-9 col-span-12">
+                    <span class="block m-auto w-[calc(100%_-_111px)] h-2 border-[1px] border-black bg-berry opacity-[0.125]" role="none"></span>
+                    <span class="block m-auto w-[calc(100%_-_93px)] h-2 border-[1px] border-black bg-berry opacity-[0.25]" role="none"></span>
+                    <span class="block m-auto w-[calc(100%_-_77px)] h-2 border-[1px] border-black bg-berry opacity-[0.375]" role="none"></span>
+                    <span class="block m-auto w-[calc(100%_-_59px)] h-2 border-[1px] border-black bg-berry opacity-[0.5]" role="none"></span>
+                    <span class="block m-auto w-[calc(100%_-_43px)] h-2 border-[1px] border-black bg-berry opacity-[0.625]" role="none"></span>
+                    <span class="block m-auto w-[calc(100%_-_27px)] h-2 border-[1px] border-black bg-berry opacity-[0.75]" role="none"></span>
+                    <span class="block m-auto w-[calc(100%_-_14px)] h-2 border-[1px] border-black bg-berry opacity-[0.875]" role="none"></span>
+                </div>
+                <div class="xl:col-start-9 xl:col-end-13 max-lg:hidden w-full h-full"></div>
+            </div>
+            <div class="w-full h-full border-[1px] border-black bg-berry">
+                <div class="grid lg:grid-cols-12 grid-cols-1 w-full h-fit">
+                    <div class="flex lg:col-start-1 lg:col-end-9 h-fit">
+                        <div class="lg:px-16 px-8 xl:text-[32px] lg:text-[24px] text-[24px] py-2">
+                            <p class="text-black basic uppercase"><span class="">The <span class="text-white">Data</span>, <span class="text-white">Cloud</span> & <span class="text-white">AI</span> Confex & Awards 2024</span> offers a unique platform for innovation leaders to glean insights from seasoned experts. This event serves as a gathering ground for industry pioneers, providing invaluable opportunities to learn from senior professionals at the forefront of data, cloud, and AI technologies. <span onclick="readAboutTextOpen()" class="text-white cursor-pointer">read more</span></p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center justify-center lg:col-start-9 lg:col-end-13 bg-black h-full border-berry border-[20px] relative">
+                        <video class="hero-video xl:max-h-[500px] max-h-[300px] w-full h-full xl:object-contain xl:object-center xl:absolute xl:top-0 xl:left-0" autoplay muted loop playsinline>
+                            <source src="./assets/videos/video.mp4" type="video/mp4" loading="lazy">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="partners-container bg-white w-full py-16 pb-32 text-black">
+        <div class="container mx-auto xlg:px-16 sm:px-8 px-4">
+            <div class="grid grid-cols-12">
+                <div class="xl:col-span-4 col-span-12 max-xl:mb-16 flex flex-col items-start justify-start relative">
+                    <h2 class="xxl:text-8xl text-6xl font-bold basic max-xl:text-center max-xl:w-full uppercase xl:sticky xl:top-[90px]">Our<br class="hidden xl:block" /> Partners</h2>
+                </div>
+                <div class="xl:col-span-8 col-span-12 flex flex-col">
+                    <p class="basic text-3xl xl:text-start text-center">Coming Soon...</p>
+                    <!--<div class="w-full flex flex-col items-center justify-center gap-12">-->
+                    <!--    <div class="partners-body flex flex-col items-center justify-center">-->
+                    <!--        <h2 class="text-3xl font-bold uppercase">Gold Partner</h2>-->
+                    <!--        <a href="https://www.nexdigm.com">-->
+                    <!--            <img src="./assets/partners/nexdigm.webp" alt="" class="w-[260px] mt-6" loading="lazy" />-->
+                    <!--        </a>-->
+                    <!--    </div>-->
+                    <!--</div>-->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="speakers-container w-full text-white pt-16" id="speakers">
+        <div class="relative col-span-12 bg-white">
+            <span class="block m-auto w-[calc(100%_-_111px)] h-5 border-[1px] border-white bg-black opacity-[0.125]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_93px)] h-5 border-[1px] border-white bg-black opacity-[0.25]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_77px)] h-5 border-[1px] border-white bg-black opacity-[0.375]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_59px)] h-5 border-[1px] border-white bg-black opacity-[0.5]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_43px)] h-5 border-[1px] border-white bg-black opacity-[0.625]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_27px)] h-5 border-[1px] border-white bg-black opacity-[0.75]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_14px)] h-5 border-[1px] border-white bg-black opacity-[0.875]" role="none"></span>
+            <div class="w-full border-t-[0.5px] border-white bg-black">
+                <div class="pt-16 pb-16">
+                    <div class="container mx-auto xlg:px-16 sm:px-8 px-4">
+                        <div class="grid grid-cols-12 gap-2">
+                            <div class="xl:col-span-4 col-span-12 flex flex-col items-start justify-start relative">
+                                <span class="xl:sticky xl:top-[90px] w-full mb-16">
+                                    <h2 class="xxl:text-8xl text-6xl font-bold basic mb-12 uppercase">FEATURED<br class="hidden xl:block" /> SPEAKERS</h2>
+                                    <p class="xl:max-w-[460px] max-w-full w-full text-[22px] basic">Join leading experts, researchers and across the data and AI community — who will speak at Data, Cloud and AI Confex and Awards 2024.</p>
+                                </span>
+                            </div>
+                            <div class="xl:col-span-8 col-span-12 flex flex-col">
+                                <!--<p class="basic text-3xl text-start">Coming Soon...</p>-->
+                                <div class="grid md:grid-cols-4 grid-cols-2 gap-2 gap-y-12 xl:max-w-[1140px]">
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-span-1 group">
+                                        <div class="speakers-image-bg border-[14px] border-primary lg:border-[18px] xl:border-[20px] w-full grayscale group-hover:grayscale-0 group-hover:border-neonPurple ease-in-out duration-300">
+                                            <img src="./assets/speakers/sample.png" alt="" class="w-full border-[1px] border-black bg-[#ccc]" loading="lazy" />
+                                        </div>
+                                        <div class="mt-2">
+                                            <p class="text-2xl font-bold lg:text-[32px] lg:leading-8 xl:text-[40px] xl:leading-10 group-hover:text-neonPurple ease-in-out duration-300">Harshad<br />Mengle</p>
+                                            <p class="text-lg mb-0 mt-2">CIO</p>
+                                            <p class="text-lg">Mercedes-Benz India Pvt. Ltd</p>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="py-24 lg:py-32 bg-black text-white">
+        <div class="xxxl:container px-16 mx-auto">
+            <div class="flex justify-between">
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="attend-container py-16 bg-black text-white">
+        <div class="container mx-auto xlg:px-16 sm:px-8 px-4">
+            <div class="grid grid-cols-12 pb-16 gap-2">
+                <div class="xl:col-span-4 col-span-12 flex flex-col items-start justify-start relative">
+                    <span class="xl:sticky xl:top-[90px]">
+                        <h2 class="xxl:text-8xl text-6xl font-bold basic mb-16 uppercase">Who<br class="hidden xl:block" /> Should<br class="hidden xl:block" /> Attend?</h2>
+                    </span>
+                </div>
+                <div class="xl:col-span-8 col-span-12 flex flex-col items-center justify-center">
+                    <div class="w-full flex flex-col items-center justify-center gap-8">
+                        <p class="w-full text-3xl mb-0 font-semibold">CXOs, Presidents, Directors, Heads, GMs & Executives of:</p>
+                        <div class="grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 w-full gap-3">
+                            <div class="basic bg-neonPurple px-2 py-2 flex flex-row items-start justify-start h-full gap-3">
+                                <span class="min-w-4 min-h-4 mt-2 bg-black block rounded-full"></span>
+                                <p class="text-2xl">Innovation</p>
+                            </div>
+                            <div class="basic bg-neonPurple px-2 py-2 flex flex-row items-start justify-start h-full gap-3">
+                                <span class="min-w-4 min-h-4 mt-2 bg-black block rounded-full"></span>
+                                <p class="text-2xl">Technology (CIO, CTO, CDO)</p>
+                            </div>
+                            <div class="basic bg-neonPurple px-2 py-2 flex flex-row items-start justify-start h-full gap-3">
+                                <span class="min-w-4 min-h-4 mt-2 bg-black block rounded-full"></span>
+                                <p class="text-2xl">Data</p>
+                            </div>
+                            <div class="basic bg-neonPurple px-2 py-2 flex flex-row items-start justify-start h-full gap-3">
+                                <span class="min-w-4 min-h-4 mt-2 bg-black block rounded-full"></span>
+                                <p class="text-2xl">Cybersecurity</p>
+                            </div>
+                            <div class="basic bg-neonPurple px-2 py-2 flex flex-row items-start justify-start h-full gap-3">
+                                <span class="min-w-4 min-h-4 mt-2 bg-black block rounded-full"></span>
+                                <p class="text-2xl">DevOps</p>
+                            </div>
+                            <div class="basic bg-neonPurple px-2 py-2 flex flex-row items-start justify-start h-full gap-3">
+                                <span class="min-w-4 min-h-4 mt-2 bg-black block rounded-full"></span>
+                                <p class="text-2xl">Analytics</p>
+                            </div>
+                            <div class="basic bg-neonPurple px-2 py-2 flex flex-row items-start justify-start h-full gap-3">
+                                <span class="min-w-4 min-h-4 mt-2 bg-black block rounded-full"></span>
+                                <p class="text-2xl">Data Governance</p>
+                            </div>
+                            <div class="basic bg-neonPurple px-2 py-2 flex flex-row items-start justify-start h-full gap-3">
+                                <span class="min-w-4 min-h-4 mt-2 bg-black block rounded-full"></span>
+                                <p class="text-2xl">Engineering</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="my-24 lg:my-32">
+                <div class="flex justify-between">
+                    <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                    <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                </div>
+            </div>
+            <div class="grid grid-cols-12 pt-16 gap-2">
+                <div class="xl:col-span-4 col-span-12 flex flex-col mb-16 items-start justify-start relative">
+                    <span class="xl:sticky xl:top-[90px]">
+                        <h2 class="xxl:text-8xl text-6xl font-bold basic mb-12 uppercase">Why<br class="hidden xl:block" /> Attend?</h2>
+                        <p class="xl:max-w-[460px] text-[22px] basic">Join thousands of data leaders, engineers, scientists and architects to explore the convergence of Data, Cloud and AI Confex and Awards 2024.</p>
+                    </span>
+                </div>
+                <div class="xl:col-span-8 col-span-12 flex flex-col items-center justify-center">
+                    <div class="w-full flex flex-col items-center justify-center gap-8">
+                        <div class="grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 w-full gap-3 h-full">
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/learning-opportunities.webp" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">Learning Opportunities:</span> Gain insights from industry experts and thought leaders through informative sessions, workshops, and panel discussions.</p>
+                                </div>
+                            </div>
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/networking.webp" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">Networking:</span> Connect with peers, industry leaders, and potential collaborators to expand your professional network and explore partnership opportunities.</p>
+                                </div>
+                            </div>
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/stay-updated.webp" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">Stay Updated:</span> Stay abreast of the latest trends, innovations, and best practices in the data, cloud, and AI landscape to remain competitive in your industry.</p>
+                                </div>
+                            </div>
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/explore-solutions.webp" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">Explore Solutions:</span> Discover cutting-edge technologies, products, and services from leading vendors and solution providers that can address your organization's needs and challenges.</p>
+                                </div>
+                            </div>
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/thought-leadership.webp" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">Thought Leadership:</span> Engage with industry leaders and influencers to gain valuable perspectives and knowledge that can drive innovation and strategic decision-making.</p>
+                                </div>
+                            </div>
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/professional-development.webp" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">Professional Development:</span> Enhance your skills and expertise through interactive workshops, training sessions, and educational resources offered at the event.</p>
+                                </div>
+                            </div>
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/inspiration.webp" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">Inspiration:</span> Gain inspiration and fresh ideas from success stories, case studies, and real-world examples shared by industry experts and innovators.</p>
+                                </div>
+                            </div>
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/recognition.jpg" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">Recognition:</span> Showcase your organization's achievements and successes by participating in awards programs and recognition ceremonies at the event.</p>
+                                </div>
+                            </div>
+                            <div class="col-span-1 group h-full">
+                                <div class="bg-white grayscale group-hover:grayscale-0 group-hover:bg-neonPurple px-4 py-4 ease-in-out duration-300 h-full">
+                                    <img src="./assets/images/roi.jpg" alt="" class="w-full h-auto object-cover mb-4 aspect-video" loading="lazy" />
+                                    <p class="text-xl group-hover:text-white text-black ease-in-out duration-300"><span class="font-bold">ROI:</span> Maximize your return on investment by leveraging the knowledge, connections, and opportunities gained from attending the event to drive business growth and success.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--<div class="partners-container bg-white w-full py-16 text-black">-->
+    <!--    <div class="container mx-auto xlg:px-16 sm:px-8 px-4">-->
+    <!--        <div class="grid grid-cols-12">-->
+    <!--            <div class="xl:col-span-4 col-span-12 max-xl:mb-16 flex flex-col items-start justify-start relative">-->
+    <!--                <h2 class="xxl:text-8xl text-6xl font-bold basic max-xl:text-center max-xl:w-full uppercase xl:sticky xl:top-[90px]">Our<br class="hidden xl:block" /> Partners</h2>-->
+    <!--            </div>-->
+    <!--            <div class="xl:col-span-8 col-span-12 flex flex-col">-->
+    <!--                <p class="basic text-3xl xl:text-start text-center">Coming Soon...</p>-->
+    <!--                <div class="w-full lg:grid lg:grid-cols-12 flex flex-col items-center justify-start gap-12">-->
+    <!--                    <div class="col-span-4 flex flex-col items-center justify-start w-full h-full">-->
+    <!--                        <h2 class="text-3xl font-black text-center uppercase">Gold Partner</h2>-->
+    <!--                        <a href="https://www.nexdigm.com" class="mt-2">-->
+    <!--                            <img src="./assets/partners/nexdigm.webp" alt="" class="w-[260px] mt-6" loading="lazy" />-->
+    <!--                        </a>-->
+    <!--                    </div>-->
+    <!--                    <div class="col-span-8">-->
+    <!--                        <p class="mb-2 md:text-justify text-start font-[400] text-xl ease-in-out duration-300">Nexdigm is an employee-owned, privately held organization that focuses on collaborating with clients to deliver high-quality, innovative results. With nearly six decades of experience, Nexdigm serves a diverse range of clients, including multinationals, listed companies, privately-owned companies, and family-owned businesses. As an end-to-end global business and professional services provider, we advise clients on matters related to strategic projects, expansion plans, and managing ongoing operations. Through our services in the USA, Asia, and Europe, we provide on-ground insights while keeping track of changing business regulations and compliances. We understand the needs of growing businesses and tailor solutions to meet your unique business needs.</p>-->
+    <!--                        <p class="mb-2 md:text-justify text-start font-[400] text-xl ease-in-out duration-300">To know more, visit <a class="text-blue-500 underline" target="_blank" href="https://www.nexdigm.com">https://www.nexdigm.com</a></p>-->
+    <!--                    </div>-->
+    <!--                </div>-->
+    <!--            </div>-->
+    <!--        </div>-->
+    <!--    </div>-->
+    <!--</div>-->
+
+    <section class="awards-container bg-white pt-16" id="awards">
+        <div class="relative col-span-12 overflow-hidden">
+            <span class="block m-auto w-[calc(100%_-_111px)] h-5 border-[1px] border-white bg-themeYellow opacity-[0.125]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_93px)] h-5 border-[1px] border-white bg-themeYellow opacity-[0.25]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_77px)] h-5 border-[1px] border-white bg-themeYellow opacity-[0.375]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_59px)] h-5 border-[1px] border-white bg-themeYellow opacity-[0.5]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_43px)] h-5 border-[1px] border-white bg-themeYellow opacity-[0.625]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_27px)] h-5 border-[1px] border-white bg-themeYellow opacity-[0.75]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_14px)] h-5 border-[1px] border-white bg-themeYellow opacity-[0.875]" role="none"></span>
+            <div class="w-full border-[0.5px] border-white bg-themeYellow">
+                <div class="absolute -z-10 h-full w-full bg-themeYellow"></div>
+            </div>
+        </div>
+        <div class="bg-themeYellow py-16">
+            <div class="container mx-auto xlg:px-16 sm:px-8 px-4">
+                <div class="grid grid-cols-12 gap-2">
+                    <div class="xl:col-span-4 col-span-12 flex flex-col items-start justify-start relative">
+                        <span class="xl:sticky xl:top-[90px] w-full mb-16">
+                            <h2 class="xxl:text-8xl text-6xl font-bold basic uppercase">Awards</h2>
+                            <!-- <p class="max-w-[460px] text-[22px] basic">Reduced prices are available for group purchases, and government.</p> -->
+                        </span>
+                    </div>
+                    <div class="xl:col-span-8 col-span-12 flex flex-col">
+                        <p class="text-2xl font-semibold basic mb-12">The Data, Cloud & AI Awards 2024 honor exceptional data, cloud computing, and AI achievements. These awards recognize organizations and individuals who excel in utilizing these technologies to drive innovation, business success, and competitive advantage.</p>
+                        <div class="flex-col flex gap-16">
+                            <div class="w-full flex flex-col gap-6">
+                                <h4 class="text-2xl font-bold basic mb-4">Individuals Awards:</h4>
+                                <div class="w-full grid lg:grid-cols-4 sm:grid-cols-3 grid-cols-2 sm:gap-4 gap-5">
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Pioneer in Data Integration</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Cloud Innovator of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Lifetime Achievement in AI and Data</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Rising Star in AI and Data</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Sustainability and Green AI Award</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Most Impactful AI Leader of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Leading Cloud Security Leader of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Best Leader in Data Management</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Ethical AI Leadership</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Women in AI Leadership Award</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Data Privacy Champion of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Best Data Management Leader of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Innovative Big Data Analytics of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Digital Transformation Leader</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Innovative CIO Award</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">CIO of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">CIO Pioneer Award</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">CDO of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Advanced Analytics Innovator</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Data Privacy and Compliance Leader</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">CTO of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Emerging Technology Leader</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">R&amp;D Excellence</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">CISO of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Cybersecurity Innovation Award</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Security Awareness Award</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="w-full flex flex-col gap-6">
+                                <h4 class="text-2xl font-bold basic mb-4">Organization Awards:</h4>
+                                <div class="w-full grid lg:grid-cols-4 sm:grid-cols-3 grid-cols-2 sm:gap-4 gap-5">
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Best Data Science Team</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Top Industry Application of AI</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Data-Driven Transformation Award</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Best AI and Data Collaboration</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4"> Best Cloud Solution</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Innovative AI Application</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Excellence in Data Analytics</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Leading AI Startup</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Outstanding Cloud Service Provider</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">AI Innovator of the Year</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Best Data Security Solution</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Top Cloud Migration Strategy</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Excellence in AI Research</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Best Use of AI in Business</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Data Science Leader</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Best Cloud Infrastructure</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">AI Ethics and Responsibility Award</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4">Pioneering Data Integration Solution</p>
+                                    </div>
+                                    <div class="col-span-1 awards-body w-full mx-auto max-w-[300px] flex flex-col items-center justify-start">
+                                        <img src="./assets/icons/trophy.webp" alt="" class="w-24 h-auto" loading="lazy" />
+                                        <p class="w-full h-full text-center font-semibold bg-black mt-4 text-themeYellow px-2 py-4"> Outstanding AI Product Development</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-container bg-black py-16 pt-32 text-white" id="pricing">
+        <div class="container mx-auto xlg:px-16 sm:px-8 px-4">
+            <div class="grid grid-cols-12 gap-2">
+                <div class="xl:col-span-4 col-span-12 flex flex-col items-start justify-start relative">
+                    <span class="xl:sticky xl:top-[90px] w-full mb-16">
+                        <h2 class="xxl:text-8xl text-6xl font-bold basic mb-12 uppercase">PRICING</h2>
+                        <p class="text-[22px] basic">Join us at the Data, Cloud & AI Confex & Awards 2024 to gain insights, network with industry leaders, and celebrate top achievements. Various pricing options are available to accommodate different needs and ensure a valuable experience for all attendees.</p>
+                    </span>
+                </div>
+                <div class="xl:col-span-8 col-span-12 flex flex-col">
+                    <div class="w-full flex flex-col items-center justify-start gap-12">
+                        <div class="bg-neonPurple p-6 grid lg:grid-cols-3 grid-cols-1 gap-[24px] w-full">
+                            <div class="lg:col-span-2 col-span-1">
+                                <h4 class="uppercase text-2xl font-black basic">_1st Early Birds Pricing</h4>
+                                <span class="lg:text-6xl text-3xl"><p class="xxxl:text-9xl lg:text-8xl text-6xl inline">&#8377; 10,000</p> + GST</span>
+                            </div>
+                            <div class="col-span-1">
+                                <p class="basic text-2xl uppercase">Valid Till</p>
+                                <p class="basic text-2xl uppercase mb-6">JUNE 12 -> JULY 12</p>
+                                <a class="bg-themeYellow text-black font-bold px-4 py-2" href="./pages/register.html">Register Now</a>
+                            </div>
+                        </div>
+                        <div class="bg-neonPurple p-6 grid lg:grid-cols-3 grid-cols-1 gap-[24px] w-full">
+                            <div class="lg:col-span-2 col-span-1">
+                                <h4 class="uppercase text-2xl font-black basic">_2nd Early Birds Pricing</h4>
+                                <span class="lg:text-6xl text-3xl"><p class="xxxl:text-9xl lg:text-8xl text-6xl inline">&#8377; 12,500</p> + GST</span>
+                            </div>
+                            <div class="col-span-1">
+                                <p class="basic text-2xl uppercase">Valid Till</p>
+                                <p class="basic text-2xl uppercase mb-6">JULY 12 -> AUG 12</p>
+                                <a class="bg-themeYellow text-black font-bold px-4 py-2" href="./pages/register.html">Register Now</a>
+                            </div>
+                        </div>
+                        <div class="bg-neonPurple p-6 grid lg:grid-cols-3 grid-cols-1 gap-[24px] w-full">
+                            <div class="lg:col-span-2 col-span-1">
+                                <h4 class="uppercase text-2xl font-black basic">_Standard Pricing</h4>
+                                <span class="lg:text-6xl text-3xl"><p class="xxxl:text-9xl lg:text-8xl text-6xl inline">&#8377; 15,000</p> + GST</span>
+                            </div>
+                            <div class="col-span-1">
+                                <p class="basic text-2xl uppercase">Valid Till</p>
+                                <p class="basic text-2xl uppercase mb-6">AUG 12 -> SEPT 12</p>
+                                <a class="bg-themeYellow text-black font-bold px-4 py-2" href="./pages/register.html">Register Now</a>
+                            </div>
+                        </div>
+                        <div class="bg-neonPurple p-6 grid lg:grid-cols-3 grid-cols-1 gap-[24px] w-full min-h-[208px]">
+                            <div class="lg:col-span-2 col-span-1 flex flex-col items-start justi1y-between">
+                                <h4 class="uppercase text-2xl font-black basic mb-8">_Award Nomination</h4>
+                                <span class="lg:text-5xl text-4xl">Registration Fee Depends on Award Category</span>
+                            </div>
+                            <div class="col-span-1">
+                                <p class="basic text-2xl uppercase">Valid Till</p>
+                                <p class="basic text-2xl uppercase mb-6">* -> SEPT 07</p>
+                                <a class="bg-themeYellow text-black font-bold px-4 py-2" href="./pages/register.html">Register Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <div class="py-24 lg:py-32 bg-black text-white">
+        <div class="xxxl:container px-16 mx-auto">
+            <div class="flex justify-between">
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="hidden lg:block w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+                <span class="w-[15px] font-mono text-2xl font-medium">+</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="venue-container pt-16 pb-16 bg-black text-white" id="venue">
+        <div class="container mx-auto xlg:px-16 sm:px-8 px-4">
+            <div class="grid grid-cols-12 gap-2">
+                <div class="xl:col-span-4 col-span-12 flex flex-col items-start justify-start relative">
+                    <span class="xl:sticky xl:top-[90px] w-full mb-16">
+                        <h2 class="xxl:text-8xl text-6xl font-bold basic uppercase">VENUE</h2>
+                    </span>
+                </div>
+                <div class="xl:col-span-8 col-span-12 flex flex-col">
+                    <iframe class="w-full h-full min-h-[300px]" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15080.432130961772!2d72.887194!3d19.102916!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c864458ec815%3A0xbd2a3b14d480af!2sHoliday%20Inn%20Mumbai%20International%20Airport%2C%20an%20IHG%20Hotel!5e0!3m2!1sen!2sin!4v1723093007149!5m2!1sen!2sin" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <p class="text-3xl mt-12 basic">Holiday Inn Mumbai International Airport</p>
+                    <a class="mt-4 uppercase bg-themeYellow px-5 py-1 text-black font-bold w-fit flex flex-row gap-2 items-center justify-center hover:bg-neon" href="https://maps.app.goo.gl/CGJ1H7ZN24i3SoKs9" target="_blank">View in Map</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="pt-16 bg-black">
+        <div class="relative col-span-12">
+            <span class="block m-auto w-[calc(100%_-_111px)] h-3.5 border-[1px] border-black bg-white opacity-[0.125]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_93px)] h-3.5 border-[1px] border-black bg-white opacity-[0.25]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_77px)] h-3.5 border-[1px] border-black bg-white opacity-[0.375]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_59px)] h-3.5 border-[1px] border-black bg-white opacity-[0.5]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_43px)] h-3.5 border-[1px] border-black bg-white opacity-[0.625]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_27px)] h-3.5 border-[1px] border-black bg-white opacity-[0.75]" role="none"></span>
+            <span class="block m-auto w-[calc(100%_-_14px)] h-3.5 border-[1px] border-black bg-white opacity-[0.875]" role="none"></span>
+            <div class="w-full border-[1px] border-black bg-white">
+                <div class="pt-16 pb-4">
+                    <div class="container mx-auto xlg:px-16 sm:px-8 px-4">
+                        <div class="grid xlg:grid-cols-2 md:grid-cols-2 grid-cols-1 text-white gap-8">
+                            
+                            <!--<div class="col-span-1 bg-black p-4">-->
+                            <!--    <h2 class="uppercase text-sm text-themeYellow basic">For Speaking Opportunities Connect with:</h2>-->
+                            <!--    <p class="font-bold mt-2 text-2xl">Mr. Navin Mittal  -  Director - Conference Production & Content</p>-->
+                            <!--    <div class="mt-4 flex flex-col items-start justify-start gap-1">-->
+                            <!--        <a class="block" href="mailto:navin@gainskillsmedia.com"><i class="fa-solid fa-envelope me-2"></i>Navin@gainskillsmedia.com</a>-->
+                            <!--        <a class="block" href="tel:9321908548"><i class="fa-solid fa-phone me-2"></i>+91 9321908548</a>-->
+                            <!--    </div>-->
+                            <!--</div>-->
+                        </div>
+                        <div class="w-full mt-8">
+                            <img src="./assets/logos/logo-black.webp" alt="gs-logo" class="w-56 pb-4" loading="lazy" />
+                            <hr class="mb-3" />
+                            <p class="font-medium text-[16px]">Gain Skills is a dynamic team of creative individuals who are passionate about their work and committed to building strong, long-term relationships with their clients. With a focus on personality, creativity, and flawless project management, We bring a blend of magic and logic to every project. We specialize in organizing bespoke events,small to large conferences and awards ceremonies also digital events. The team prides itself on being easy to work with, straightforward, and possessing a sense of humor. We strive for success and perfection in everything we do, and Our growing team of young and vibrant individuals embodies the Gain Skills spirit.</p>
+                        </div>
+                        <div class="follow">
+                            <div class="flex flex-col items-start gap-2 mt-3">
+                                <p class="font-bold pe-4">Follow Us:</p>
+                                <div class="flex flex-row items-center justify-start gap-4">
+                                    <a href="https://www.linkedin.com/company/gain-skills-business-media/mycompany/?viewAsMember=true" target="_blank" class="rounded-full border-black border-[1px] w-8 h-8 flex flex-col items-center justify-center">
+                                        <i class="fa-brands fa-linkedin-in"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/gainskillsmedia/?igshid=YmMyMTA2M2Y%3D" target="_blank" class="rounded-full border-black border-[1px] w-8 h-8 flex flex-col items-center justify-center">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a href="https://www.facebook.com/Gain-Skills-Business-Media-Pvt-Ltd-104212602631585" target="_blank" class="rounded-full border-black border-[1px] w-8 h-8 flex flex-col items-center justify-center">
+                                        <i class="fa-brands fa-facebook-f"></i>
+                                    </a>
+                                    <a href="https://www.youtube.com/@GainSkillsMedia" target="_blank" class="rounded-full border-black border-[1px] w-8 h-8 flex flex-col items-center justify-center">
+                                        <i class="fa-brands fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full">
+                            <img src="./assets/logos/logo-xl.webp" alt="" class="w-full h-auto invert xl:mt-16 mt-8" />
+                        </div>
+                        <div class="w-full flex flex-row flex-wrap items-center justify-center mt-8 border-t-[1px] pt-6">
+                            <div class="text-black flex flex-row flex-wrap items-center justify-center">
+                                <div class="flex flex-row flex-wrap items-center">
+                                    <i class="fa-regular fa-copyright pe-2 text-2xl"></i>
+                                    <p class="footer-copyright-text">Copyright</p>
+                                </div>
+                                <div class="h-5 w-[1px] mx-3 bg-black"></div>
+                                <p class="footer-copy-text"><a href="https://www.gainskillsmedia.com" target="_blank">GainSkills Business Media Pvt Ltd</a> - 2024</p>
+                                <div class="h-5 w-[1px] mx-3 bg-black"></div>
+                                <a href="https://gainskillsmedia.com/pages/privacy-&amp;-policy" target="_blank" class="privacy-link">Privacy Policy</a>
+                                <div class="h-5 w-[1px] mx-3 bg-black"></div>
+                                <a href="https://gainskillsmedia.com/pages/refund-policy-and-t&amp;c" class="privacy-link" target="_blank">Refund and Terms &amp; Condition</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/script.js?v=1.10002"></script>
+    <script src="./js/wow/wow.min.js"></script>
+    <script>
+        new WOW().init();
+    </script>
+</body>
+
+</html>
